@@ -2,7 +2,7 @@
 # CO2-Light
 CO2 indicator is measuring the CO2 concentration in the surounding air.
 
-Full project description on my Project Page
+Full project description on my  [Project Page](https://sites.google.com/site/tsrprojekt/projekte/co2-indicator)
 
 First version (V0) makes use of a CCS811 sensor
 
